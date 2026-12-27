@@ -1,0 +1,8 @@
+﻿Machine: AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD, 16 CPU threads, Windows 11; no GPU used
+Timed on 100 validation photos (seeded sample)
+
+Human baseline:   about 20 s per photo (self-timed during Lab 2 labelling)
+Symbolic (rule):  mean 0.005 s, median 0.005 s per photo (about 11,572 photos per minute)
+Deep learning:    mean 0.170 s, median 0.166 s per photo (about 352 photos per minute); loading the model once: 1.2 s
+LLM (v3_test.jsonl): mean 4.833 s, median 5.010 s per photo (about 12 photos per minute) [saved harness timings]
+LLM (v3_val.jsonl): mean 2.886 s, median 2.890 s per photo (about 21 photos per minute) [saved harness timings]

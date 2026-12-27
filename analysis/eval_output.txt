@@ -1,0 +1,147 @@
+==================================================================
+HUMAN EVALUATION SUBSET
+==================================================================
+
+Human baseline  (n = 45)
+  macro-F1 (primary)  0.911
+  accuracy            0.911
+  bin        precision  recall     F1
+  recycling       0.82    0.93   0.87
+  organics        1.00    1.00   1.00
+  garbage         0.92    0.80   0.86
+  confusion matrix (rows = predicted, columns = actual)
+                    recycling   organics    garbage
+  pred recycling           14          0          3
+  pred organics             0         15          0
+  pred garbage              1          0         12
+
+Symbolic approach  (n = 45)
+  macro-F1 (primary)  0.474
+  accuracy            0.467
+  bin        precision  recall     F1
+  recycling       0.36    0.53   0.43
+  organics        0.75    0.40   0.52
+  garbage         0.47    0.47   0.47
+  confusion matrix (rows = predicted, columns = actual)
+                    recycling   organics    garbage
+  pred recycling            8          7          7
+  pred organics             1          6          1
+  pred garbage              6          2          7
+
+Agreement on the subset
+  both right           18
+  only human right     23
+  only symbolic right  3
+  both wrong           1
+
+==================================================================
+FULL TEST SET
+==================================================================
+
+Symbolic approach  (n = 2204)
+  macro-F1 (primary)  0.428
+  accuracy            0.487
+  bin        precision  recall     F1
+  recycling       0.68    0.52   0.59
+  organics        0.34    0.50   0.40
+  garbage         0.24    0.38   0.29
+  confusion matrix (rows = predicted, columns = actual)
+                    recycling   organics    garbage
+  pred recycling          787        104        258
+  pred organics           199        114         26
+  pred garbage            534         10        172
+
+Always 'recycling' (reference only)  (n = 2204)
+  macro-F1 (primary)  0.272
+  accuracy            0.690
+  bin        precision  recall     F1
+  recycling       0.69    1.00   0.82
+  organics        0.00    0.00   0.00
+  garbage         0.00    0.00   0.00
+  confusion matrix (rows = predicted, columns = actual)
+                    recycling   organics    garbage
+  pred recycling         1520        228        456
+  pred organics             0          0          0
+  pred garbage              0          0          0
+
+==================================================================
+IS THE SUBSET REPRESENTATIVE?
+==================================================================
+  subset                 recycling 15 (33%)   organics 15 (33%)   garbage 15 (33%)
+  full test set          recycling 1520 (69%)   organics 228 (10%)   garbage 456 (21%)
+  symbolic macro-F1: subset 0.474, full test set 0.428
+
+==================================================================
+BREAKDOWNS FOR THE DISCUSSION
+==================================================================
+
+Human accuracy by photo style (subset)
+    85%   23/27    default
+   100%   18/18    real_world
+
+Symbolic accuracy by photo style (full test set)
+    47%  519/1102  default
+    50%  554/1102  real_world
+
+Symbolic accuracy by item type (full test set, worst first)
+    14%   11/76    clothing
+    14%   11/76    plastic_straws
+    24%   18/76    glass_food_jars
+    25%   19/76    styrofoam_food_containers
+    28%   21/76    cardboard_boxes
+    29%   22/76    shoes
+    30%   23/76    styrofoam_cups
+    34%   26/76    eggshells
+    37%   28/76    aluminum_food_cans
+    38%   29/76    cardboard_packaging
+    45%   34/76    newspaper
+    47%   36/76    steel_food_cans
+    50%   38/76    aerosol_cans
+    50%   38/76    glass_beverage_bottles
+    54%   41/76    disposable_plastic_cutlery
+    55%   42/76    glass_cosmetic_containers
+    55%   42/76    paper_cups
+    57%   43/76    coffee_grounds
+    57%   43/76    plastic_trash_bags
+    58%   44/76    plastic_cup_lids
+    59%   45/76    aluminum_soda_cans
+    59%   45/76    food_waste
+    63%   48/76    office_paper
+    63%   48/76    plastic_soda_bottles
+    66%   50/76    plastic_shopping_bags
+    70%   53/76    plastic_water_bottles
+    72%   55/76    plastic_detergent_bottles
+    72%   55/76    plastic_food_containers
+    86%   65/76    magazines
+
+Where the symbolic approach sends each item type (full test set)
+  item type                   correct bin   -> recycling  -> organics   -> garbage
+  clothing                    garbage                 55           10           11
+  disposable_plastic_cutlery  garbage                 29            6           41
+  plastic_cup_lids            garbage                 29            3           44
+  plastic_straws              garbage                 63            2           11
+  plastic_trash_bags          garbage                 32            1           43
+  shoes                       garbage                 50            4           22
+  coffee_grounds              organics                31           43            2
+  eggshells                   organics                44           26            6
+  food_waste                  organics                29           45            2
+  aerosol_cans                recycling               38            8           30
+  aluminum_food_cans          recycling               28            4           44
+  aluminum_soda_cans          recycling               45            4           27
+  cardboard_boxes             recycling               21           50            5
+  cardboard_packaging         recycling               29           44            3
+  glass_beverage_bottles      recycling               38            8           30
+  glass_cosmetic_containers   recycling               42            2           32
+  glass_food_jars             recycling               18            9           49
+  magazines                   recycling               65           10            1
+  newspaper                   recycling               34            6           36
+  office_paper                recycling               48            6           22
+  paper_cups                  recycling               42           10           24
+  plastic_detergent_bottles   recycling               55            4           17
+  plastic_food_containers     recycling               55            5           16
+  plastic_shopping_bags       recycling               50            3           23
+  plastic_soda_bottles        recycling               48           14           14
+  plastic_water_bottles       recycling               53            1           22
+  steel_food_cans             recycling               36            6           34
+  styrofoam_cups              recycling               23            1           52
+  styrofoam_food_containers   recycling               19            4           53

@@ -1,0 +1,102 @@
+================================================================
+THE 45 HAND-LABELLED PHOTOS  (15 per bin)
+================================================================
+
+--- HUMAN (45 photos) ---
+  accuracy 0.911    macro-F1 0.911
+
+  bin        precision  recall     F1
+  recycling       0.82    0.93   0.87
+  organics        1.00    1.00   1.00
+  garbage         0.92    0.80   0.86
+
+  confusion matrix (rows = predicted, columns = actual)
+                   act rec  act org  act gar
+  pred recycling        14        0        3
+  pred organics          0       15        0
+  pred garbage           1        0       12
+
+--- RULE-BASED (45 photos) ---
+  accuracy 0.467    macro-F1 0.474
+
+  bin        precision  recall     F1
+  recycling       0.36    0.53   0.43
+  organics        0.75    0.40   0.52
+  garbage         0.47    0.47   0.47
+
+  confusion matrix (rows = predicted, columns = actual)
+                   act rec  act org  act gar
+  pred recycling         8        7        7
+  pred organics          1        6        1
+  pred garbage           6        2        7
+
+--- by photo style ---
+  human
+      85%   23/27   default
+     100%   18/18   real_world
+
+  rule-based
+      44%    8/18   real_world
+      48%   13/27   default
+
+--- do they get the same photos wrong? ---
+  both right         18
+  only human right   23
+  only rule right     3
+  both wrong          1
+
+================================================================
+ALL 2,204 TEST PHOTOS  (natural mix of bins; rule-based only)
+================================================================
+
+--- RULE-BASED (2204 photos) ---
+  accuracy 0.487    macro-F1 0.428
+
+  bin        precision  recall     F1
+  recycling       0.68    0.52   0.59
+  organics        0.34    0.50   0.40
+  garbage         0.24    0.38   0.29
+
+  confusion matrix (rows = predicted, columns = actual)
+                   act rec  act org  act gar
+  pred recycling       787      104      258
+  pred organics        199      114       26
+  pred garbage         534       10      172
+
+--- by photo style ---
+  rule-based
+      47%  519/1102 default
+      50%  554/1102 real_world
+
+--- by item type (worst first) ---
+  rule-based
+      14%   11/76   clothing
+      14%   11/76   plastic_straws
+      24%   18/76   glass_food_jars
+      25%   19/76   styrofoam_food_containers
+      28%   21/76   cardboard_boxes
+      29%   22/76   shoes
+      30%   23/76   styrofoam_cups
+      34%   26/76   eggshells
+      37%   28/76   aluminum_food_cans
+      38%   29/76   cardboard_packaging
+      45%   34/76   newspaper
+      47%   36/76   steel_food_cans
+      50%   38/76   aerosol_cans
+      50%   38/76   glass_beverage_bottles
+      54%   41/76   disposable_plastic_cutlery
+      55%   42/76   glass_cosmetic_containers
+      55%   42/76   paper_cups
+      57%   43/76   coffee_grounds
+      57%   43/76   plastic_trash_bags
+      58%   44/76   plastic_cup_lids
+      59%   45/76   aluminum_soda_cans
+      59%   45/76   food_waste
+      63%   48/76   office_paper
+      63%   48/76   plastic_soda_bottles
+      66%   50/76   plastic_shopping_bags
+      70%   53/76   plastic_water_bottles
+      72%   55/76   plastic_detergent_bottles
+      72%   55/76   plastic_food_containers
+      86%   65/76   magazines
+

@@ -1,0 +1,46 @@
+{"model": "gemma4:e4b", "options": {"temperature": 0, "seed": 0, "num_ctx": 8192}, "schema": {"type": "object", "properties": {"answer": {"type": "string", "enum": ["recycling", "organics", "garbage"]}}, "required": ["answer"]}, "think": false, "prompt": "You are helping a resident of the Region of Peel (Ontario, Canada) sort their waste.\nLook at the photo of a single waste item and decide which curbside stream it belongs in:\nrecycling (blue cart), organics (green cart), or garbage (grey cart).\n\nRegion of Peel sorting rules:\n- Recycling (blue cart): paper, newspapers, magazines, cardboard, paper cups, plastic containers and tubs, foam cups and foam food containers, metal cans (including empty aerosol cans), glass bottles and jars.\n- Organics (green cart): food scraps, including fruit and vegetable peels, eggshells, and coffee grounds.\n- Garbage (grey cart): plastic cutlery, plastic straws, and coffee-cup lids. For this task, clothing and shoes also count as garbage.", "image_attached": true}
+{"id": "ex_001", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 35.7, "prompt_tokens": 254}
+{"id": "ex_002", "prediction": "organics", "raw": "{\n  \"answer\": \"organics\"\n}", "seconds": 6.85, "prompt_tokens": 254}
+{"id": "ex_003", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 6.58, "prompt_tokens": 254}
+{"id": "ex_004", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 6.0, "prompt_tokens": 254}
+{"id": "ex_005", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.72, "prompt_tokens": 254}
+{"id": "ex_006", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 6.1, "prompt_tokens": 254}
+{"id": "ex_007", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.92, "prompt_tokens": 254}
+{"id": "ex_008", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.7, "prompt_tokens": 254}
+{"id": "ex_009", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.43, "prompt_tokens": 254}
+{"id": "ex_010", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 5.18, "prompt_tokens": 254}
+{"id": "ex_011", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.14, "prompt_tokens": 254}
+{"id": "ex_012", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 5.34, "prompt_tokens": 254}
+{"id": "ex_013", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.15, "prompt_tokens": 254}
+{"id": "ex_014", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.24, "prompt_tokens": 254}
+{"id": "ex_015", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 5.02, "prompt_tokens": 254}
+{"id": "ex_016", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.26, "prompt_tokens": 254}
+{"id": "ex_017", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 5.08, "prompt_tokens": 254}
+{"id": "ex_018", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.06, "prompt_tokens": 254}
+{"id": "ex_019", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.12, "prompt_tokens": 254}
+{"id": "ex_020", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.02, "prompt_tokens": 254}
+{"id": "ex_021", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 5.02, "prompt_tokens": 254}
+{"id": "ex_022", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 5.03, "prompt_tokens": 254}
+{"id": "ex_023", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.04, "prompt_tokens": 254}
+{"id": "ex_024", "prediction": "organics", "raw": "{\n  \"answer\": \"organics\"\n}", "seconds": 5.35, "prompt_tokens": 254}
+{"id": "ex_025", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.08, "prompt_tokens": 254}
+{"id": "ex_026", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.02, "prompt_tokens": 254}
+{"id": "ex_027", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.06, "prompt_tokens": 254}
+{"id": "ex_028", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.01, "prompt_tokens": 254}
+{"id": "ex_029", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.02, "prompt_tokens": 254}
+{"id": "ex_030", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.09, "prompt_tokens": 254}
+{"id": "ex_031", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 4.97, "prompt_tokens": 254}
+{"id": "ex_032", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.0, "prompt_tokens": 254}
+{"id": "ex_033", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.08, "prompt_tokens": 254}
+{"id": "ex_034", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.02, "prompt_tokens": 254}
+{"id": "ex_035", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.07, "prompt_tokens": 254}
+{"id": "ex_036", "prediction": "organics", "raw": "{\"answer\": \"organics\"}", "seconds": 4.94, "prompt_tokens": 254}
+{"id": "ex_037", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.16, "prompt_tokens": 254}
+{"id": "ex_038", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.14, "prompt_tokens": 254}
+{"id": "ex_039", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 4.99, "prompt_tokens": 254}
+{"id": "ex_040", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 4.98, "prompt_tokens": 254}
+{"id": "ex_041", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.06, "prompt_tokens": 254}
+{"id": "ex_042", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.04, "prompt_tokens": 254}
+{"id": "ex_043", "prediction": "recycling", "raw": "{\"answer\": \"recycling\"}", "seconds": 5.16, "prompt_tokens": 254}
+{"id": "ex_044", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.06, "prompt_tokens": 254}
+{"id": "ex_045", "prediction": "garbage", "raw": "{\"answer\": \"garbage\"}", "seconds": 5.0, "prompt_tokens": 254}

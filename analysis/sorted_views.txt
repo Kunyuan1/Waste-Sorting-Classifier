@@ -1,0 +1,272 @@
+
+==========================================================
+sorted by mean_hue  (low to high)
+==========================================================
+  REC      22.58   cardboard_boxes
+  ORG      25.85   coffee_grounds
+  REC      26.67   cardboard_packaging
+  ORG      28.42   eggshells
+  ORG      29.80   food_waste
+  REC      34.14   steel_food_cans
+  REC      40.47   glass_food_jars
+  REC      42.04   newspaper
+  REC      42.15   paper_cups
+  REC      42.33   glass_beverage_bottles
+  GAR      45.55   shoes
+  REC      46.00   plastic_soda_bottles
+  REC      46.65   aluminum_food_cans
+  REC      47.12   styrofoam_food_containers
+  GAR      47.82   clothing
+  REC      48.92   plastic_detergent_bottles
+  REC      52.18   glass_cosmetic_containers
+  REC      52.72   styrofoam_cups
+  REC      52.86   aluminum_soda_cans
+  GAR      52.97   plastic_cup_lids
+  REC      53.00   office_paper
+  REC      56.97   plastic_food_containers
+  GAR      58.62   plastic_trash_bags
+  REC      58.89   magazines
+  GAR      61.55   plastic_straws
+  REC      63.49   aerosol_cans
+  REC      65.52   plastic_water_bottles
+  REC      67.83   plastic_shopping_bags
+  GAR      69.20   disposable_plastic_cutlery
+  -> stream changes 15 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by hue_spread  (low to high)
+==========================================================
+  REC      21.55   cardboard_boxes
+  REC      29.07   cardboard_packaging
+  ORG      34.24   food_waste
+  ORG      34.62   eggshells
+  REC      34.79   newspaper
+  GAR      35.71   plastic_cup_lids
+  REC      36.47   aluminum_food_cans
+  ORG      36.71   coffee_grounds
+  REC      37.30   styrofoam_food_containers
+  REC      37.34   styrofoam_cups
+  REC      37.41   steel_food_cans
+  REC      38.01   glass_beverage_bottles
+  REC      39.31   paper_cups
+  REC      40.26   glass_food_jars
+  REC      41.27   plastic_soda_bottles
+  REC      41.55   plastic_water_bottles
+  GAR      43.61   plastic_trash_bags
+  GAR      44.02   disposable_plastic_cutlery
+  REC      44.27   plastic_shopping_bags
+  REC      44.59   office_paper
+  REC      44.93   plastic_food_containers
+  REC      45.49   glass_cosmetic_containers
+  REC      45.77   aerosol_cans
+  REC      46.15   plastic_detergent_bottles
+  GAR      47.19   shoes
+  GAR      48.09   clothing
+  REC      48.56   aluminum_soda_cans
+  GAR      49.41   plastic_straws
+  REC      50.36   magazines
+  -> stream changes 12 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by mean_saturation  (low to high)
+==========================================================
+  REC      16.99   styrofoam_cups
+  REC      24.76   styrofoam_food_containers
+  GAR      31.84   plastic_cup_lids
+  REC      33.10   steel_food_cans
+  REC      38.73   glass_cosmetic_containers
+  REC      40.53   aluminum_food_cans
+  GAR      43.67   plastic_trash_bags
+  REC      44.37   glass_food_jars
+  REC      49.20   newspaper
+  REC      49.65   aluminum_soda_cans
+  REC      51.03   paper_cups
+  GAR      51.72   shoes
+  REC      52.39   glass_beverage_bottles
+  REC      52.52   plastic_food_containers
+  GAR      53.19   disposable_plastic_cutlery
+  REC      57.73   office_paper
+  REC      60.98   aerosol_cans
+  REC      62.42   plastic_detergent_bottles
+  REC      63.71   cardboard_packaging
+  REC      65.82   plastic_water_bottles
+  GAR      67.64   clothing
+  REC      72.04   plastic_shopping_bags
+  REC      75.73   plastic_soda_bottles
+  REC      80.25   cardboard_boxes
+  ORG      80.38   eggshells
+  REC      90.26   magazines
+  ORG      95.83   coffee_grounds
+  GAR      97.32   plastic_straws
+  ORG     105.38   food_waste
+  -> stream changes 15 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by mean_brightness  (low to high)
+==========================================================
+  GAR     130.85   plastic_trash_bags
+  ORG     132.56   coffee_grounds
+  GAR     162.86   shoes
+  REC     163.76   magazines
+  REC     164.72   newspaper
+  REC     165.92   steel_food_cans
+  REC     168.70   aerosol_cans
+  ORG     170.12   food_waste
+  GAR     174.74   clothing
+  REC     175.61   plastic_soda_bottles
+  REC     176.18   aluminum_food_cans
+  ORG     176.28   eggshells
+  REC     176.68   aluminum_soda_cans
+  REC     179.14   office_paper
+  GAR     179.24   disposable_plastic_cutlery
+  GAR     183.63   plastic_straws
+  REC     184.66   glass_cosmetic_containers
+  REC     184.98   paper_cups
+  REC     186.53   plastic_shopping_bags
+  GAR     186.58   plastic_cup_lids
+  REC     189.79   cardboard_boxes
+  REC     190.21   plastic_food_containers
+  REC     191.33   cardboard_packaging
+  REC     192.81   styrofoam_food_containers
+  REC     197.42   styrofoam_cups
+  REC     197.91   plastic_water_bottles
+  REC     200.06   glass_food_jars
+  REC     210.50   glass_beverage_bottles
+  REC     222.66   plastic_detergent_bottles
+  -> stream changes 12 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by brightness_spread  (low to high)
+==========================================================
+  REC      33.08   plastic_detergent_bottles
+  REC      37.77   glass_beverage_bottles
+  GAR      41.14   plastic_cup_lids
+  REC      42.49   styrofoam_food_containers
+  REC      42.77   styrofoam_cups
+  REC      43.82   plastic_water_bottles
+  REC      44.83   cardboard_boxes
+  REC      47.02   plastic_food_containers
+  GAR      48.07   plastic_straws
+  GAR      49.15   disposable_plastic_cutlery
+  REC      49.39   glass_food_jars
+  REC      51.71   glass_cosmetic_containers
+  REC      52.07   plastic_shopping_bags
+  REC      52.34   plastic_soda_bottles
+  REC      52.37   paper_cups
+  REC      52.50   cardboard_packaging
+  REC      54.17   office_paper
+  REC      54.76   aluminum_soda_cans
+  ORG      55.50   eggshells
+  REC      57.63   aluminum_food_cans
+  REC      60.86   aerosol_cans
+  GAR      62.74   clothing
+  ORG      63.61   food_waste
+  REC      65.88   newspaper
+  REC      66.89   magazines
+  REC      67.50   steel_food_cans
+  GAR      71.13   shoes
+  GAR      71.91   plastic_trash_bags
+  ORG      77.49   coffee_grounds
+  -> stream changes 11 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by edge_density  (low to high)
+==========================================================
+  REC       0.03   styrofoam_food_containers
+  REC       0.03   styrofoam_cups
+  REC       0.04   plastic_detergent_bottles
+  REC       0.04   cardboard_boxes
+  GAR       0.04   plastic_cup_lids
+  REC       0.05   glass_cosmetic_containers
+  REC       0.05   cardboard_packaging
+  REC       0.05   paper_cups
+  REC       0.05   glass_beverage_bottles
+  REC       0.06   plastic_shopping_bags
+  GAR       0.06   shoes
+  REC       0.06   plastic_water_bottles
+  GAR       0.07   plastic_trash_bags
+  REC       0.07   plastic_food_containers
+  REC       0.07   plastic_soda_bottles
+  ORG       0.07   eggshells
+  REC       0.07   aerosol_cans
+  REC       0.07   glass_food_jars
+  GAR       0.07   disposable_plastic_cutlery
+  REC       0.08   office_paper
+  REC       0.09   steel_food_cans
+  REC       0.09   aluminum_food_cans
+  GAR       0.09   plastic_straws
+  ORG       0.09   coffee_grounds
+  REC       0.09   aluminum_soda_cans
+  GAR       0.10   clothing
+  ORG       0.11   food_waste
+  REC       0.12   newspaper
+  REC       0.14   magazines
+  -> stream changes 16 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by hough_circles  (low to high)
+==========================================================
+  REC       0.20   styrofoam_food_containers
+  REC       0.35   cardboard_boxes
+  REC       0.57   cardboard_packaging
+  REC       0.70   styrofoam_cups
+  REC       0.75   plastic_shopping_bags
+  REC       0.82   glass_beverage_bottles
+  REC       0.90   plastic_detergent_bottles
+  REC       1.12   glass_cosmetic_containers
+  REC       1.20   paper_cups
+  GAR       1.43   plastic_cup_lids
+  GAR       1.50   shoes
+  REC       2.12   glass_food_jars
+  REC       2.23   plastic_water_bottles
+  GAR       2.52   plastic_trash_bags
+  REC       2.77   aerosol_cans
+  GAR       2.90   disposable_plastic_cutlery
+  REC       2.95   office_paper
+  REC       2.95   plastic_food_containers
+  REC       3.08   plastic_soda_bottles
+  GAR       3.40   plastic_straws
+  ORG       3.70   eggshells
+  ORG       3.85   coffee_grounds
+  REC       4.20   steel_food_cans
+  GAR       4.22   clothing
+  REC       4.45   aluminum_food_cans
+  REC       6.40   aluminum_soda_cans
+  ORG       6.50   food_waste
+  REC       6.80   newspaper
+  REC       9.65   magazines
+  -> stream changes 13 times reading down (2 = perfectly grouped, 28 = fully mixed)
+
+==========================================================
+sorted by hough_lines  (low to high)
+==========================================================
+  REC       0.97   glass_cosmetic_containers
+  REC       1.00   plastic_detergent_bottles
+  REC       2.05   styrofoam_food_containers
+  GAR       2.30   plastic_cup_lids
+  REC       2.33   paper_cups
+  REC       2.42   plastic_shopping_bags
+  ORG       2.55   eggshells
+  GAR       2.58   shoes
+  REC       2.62   styrofoam_cups
+  GAR       2.70   plastic_trash_bags
+  REC       3.02   cardboard_packaging
+  REC       3.55   cardboard_boxes
+  REC       4.05   plastic_soda_bottles
+  REC       4.17   plastic_water_bottles
+  REC       4.20   plastic_food_containers
+  REC       4.42   glass_food_jars
+  REC       4.47   glass_beverage_bottles
+  ORG       4.80   coffee_grounds
+  REC       4.97   aerosol_cans
+  GAR       5.25   clothing
+  REC       5.42   aluminum_food_cans
+  REC       5.53   steel_food_cans
+  GAR       6.72   disposable_plastic_cutlery
+  REC       6.80   aluminum_soda_cans
+  REC       6.97   office_paper
+  ORG       7.25   food_waste
+  GAR       9.82   plastic_straws
+  REC      11.03   magazines
+  REC      12.97   newspaper
+  -> stream changes 16 times reading down (2 = perfectly grouped, 28 = fully mixed)

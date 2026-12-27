@@ -1,0 +1,39 @@
+# Datasets — see data/README.md for how to fetch these
+data/kaggle/
+data/own_photos/
+
+# Trained model weights
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Credentials — never commit these
+kaggle.json
+.kaggle/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Baseline images are regenerable: python scripts/sample_baseline.py
+data/labels/baseline_images/
+
+# Deep learning: cached MobileNetV2 outputs are regenerable
+# (python approaches/deep_learning/extract_features.py)
+approaches/deep_learning/features/
+
+# Written by report/supplemental_build/supplemental_content.py
+report/supplemental_build/supp_spec.json
+
+# Clean copy for the public repository (it is its own git repository)
+public_release/
